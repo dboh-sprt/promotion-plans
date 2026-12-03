@@ -351,6 +351,15 @@
   .pblock .row.hd .nv{font-weight:700;}
   .pblock .low{color:#F04452 !important;}
 </style>
+<style id="super">
+  .pblock .row{grid-template-columns:1fr 92px 104px 100px 112px 66px;}
+  .pblock .fe{color:var(--t2); font-weight:600;}
+  .pblock .row.hd .fe{color:#7A5AF8; font-weight:700;}
+  .pblock .fe.na{color:var(--t4); font-weight:400;}
+  .pblock .fe.low{color:#F04452 !important; font-weight:800;}
+  .chip.super{background:#F1ECFF !important; color:#6A46E5 !important; box-shadow:none !important; margin-left:6px; font-size:10.5px;}
+  @media(max-width:760px){.pblock .row{grid-template-columns:1fr 64px 72px 70px 72px 46px; font-size:11.5px;}}
+</style>
 </head>
 <body>
 
@@ -505,40 +514,41 @@
 
     <div class="pblock">
       <div class="ph"><h3>부담 없는 선물</h3><span class="chip gray">2~3만원대</span></div>
-      <div class="row hd"><span class="pn">제품</span><span>할인가</span><span class="nv">네이버 쿠폰가</span><span class="fc">5% 쿠폰가</span><span>마진율</span></div>
-        <div class="row main"><span class="pn"><b>힙앤레그</b></span><span>24,900</span><span class="nv">22,410</span><span class="fc">23,655</span><span class="mg">50.8%</span></div>
-        <div class="row main"><span class="pn"><b>릴렉스틱볼</b></span><span>29,900</span><span class="nv">26,910</span><span class="fc">28,405</span><span class="mg">44.3%</span></div>
-        <div class="row opt"><span class="pn"><span class="sub">└ 1+1</span></span><span>54,900</span><span class="nv">49,900</span><span class="fc">52,155</span><span class="mg">45.5%</span></div>
-        <div class="row main"><span class="pn"><b>필라테스바</b></span><span>29,900</span><span class="nv">26,910</span><span class="fc">28,405</span><span class="mg">28.6%</span></div>
-        <div class="row main"><span class="pn"><b>올인원마사지기</b></span><span>33,900</span><span class="nv">30,510</span><span class="fc">32,205</span><span class="mg">50.2%</span></div>
-        <div class="row opt"><span class="pn"><span class="sub">└ 1+1</span></span><span>62,900</span><span class="nv">57,900</span><span class="fc">59,755</span><span class="mg">50.7%</span></div>
+      <div class="row hd"><span class="pn">제품</span><span>할인가</span><span class="nv">네이버 쿠폰가</span><span class="fc">5% 쿠폰가</span><span class="fe">적립 후 체감가</span><span>마진율</span></div>
+        <div class="row main"><span class="pn"><b>힙앤레그</b></span><span>24,900</span><span class="nv">22,410</span><span class="fc">23,655</span><span class="fe na">—</span><span class="mg">50.8%</span></div>
+        <div class="row main"><span class="pn"><b>릴렉스틱볼</b><span class="chip super">슈퍼적립</span></span><span>29,900</span><span class="nv">26,910</span><span class="fc">28,405</span><span class="fe low">24,219</span><span class="mg">44.3%</span></div>
+        <div class="row opt"><span class="pn"><span class="sub">└ 1+1</span></span><span>54,900</span><span class="nv">49,900</span><span class="fc">52,155</span><span class="fe low">44,910</span><span class="mg">45.5%</span></div>
+        <div class="row main"><span class="pn"><b>필라테스바</b></span><span>29,900</span><span class="nv">26,910</span><span class="fc">28,405</span><span class="fe na">—</span><span class="mg">28.6%</span></div>
+        <div class="row main"><span class="pn"><b>올인원마사지기</b><span class="chip super">슈퍼적립</span></span><span>33,900</span><span class="nv">30,510</span><span class="fc">32,205</span><span class="fe low">27,459</span><span class="mg">32.2%</span></div>
+        <div class="row opt"><span class="pn"><span class="sub">└ 1+1</span></span><span>62,900</span><span class="nv">57,900</span><span class="fc">59,755</span><span class="fe low">52,110</span><span class="mg">32.7%</span></div>
     </div>
     <div class="pblock">
       <div class="ph"><h3>마음을 전하는 선물</h3><span class="chip gray">4~7만원대</span></div>
-      <div class="row hd"><span class="pn">제품</span><span>할인가</span><span class="nv">네이버 쿠폰가</span><span class="fc">5% 쿠폰가</span><span>마진율</span></div>
-        <div class="row main"><span class="pn"><b>잔망루피 에디션 릴렉스틱</b></span><span>43,900</span><span class="nv">39,510</span><span class="fc">41,705</span><span class="mg">47.6%</span></div>
-        <div class="row opt"><span class="pn"><span class="sub">└ 잔망루피볼</span></span><span>29,900</span><span class="nv">26,910</span><span class="fc">28,405</span><span class="mg">36.5%</span></div>
-        <div class="row main"><span class="pn"><b>릴렉스틱 오리지널</b></span><span>43,900</span><span class="nv">39,510</span><span class="fc">41,705</span><span class="mg">48.2%</span></div>
-        <div class="row opt"><span class="pn"><span class="sub">└ 숏</span></span><span>33,900</span><span class="nv">30,510</span><span class="fc">32,205</span><span class="mg">41.0%</span></div>
-        <div class="row opt"><span class="pn"><span class="sub">└ 롱</span></span><span>54,900</span><span class="nv">49,900</span><span class="fc">52,155</span><span class="mg">52.4%</span></div>
-        <div class="row main"><span class="pn"><b>릴렉스틱 오리지널+볼</b> <span class="chip gray">+포인트링</span></span><span>67,900</span><span class="nv">62,900</span><span class="fc">64,505</span><span class="mg">43.4%</span></div>
-        <div class="row opt"><span class="pn"><span class="sub">└ 숏+볼</span><span class="chip gray">+포인트링</span></span><span>57,900</span><span class="nv">52,900</span><span class="fc">55,005</span><span class="mg">39.6%</span></div>
-        <div class="row opt"><span class="pn"><span class="sub">└ 롱+볼</span><span class="chip gray">+포인트링</span></span><span>77,900</span><span class="nv">72,900</span><span class="fc">74,005</span><span class="mg">46.3%</span></div>
-        <div class="row main"><span class="pn"><b>바리바디 릴렉스틱 + 마사지볼 홀리데이 에디션</b> <span class="chip blue">12/18(금) 하루</span></span><span>69,900</span><span class="nv">64,900</span><span class="fc">66,405</span><span class="mg">64.8%</span></div>
+      <div class="row hd"><span class="pn">제품</span><span>할인가</span><span class="nv">네이버 쿠폰가</span><span class="fc">5% 쿠폰가</span><span class="fe">적립 후 체감가</span><span>마진율</span></div>
+        <div class="row main"><span class="pn"><b>잔망루피 에디션 릴렉스틱</b><span class="chip super">슈퍼적립</span></span><span>43,900</span><span class="nv">39,510</span><span class="fc">41,705</span><span class="fe low">35,559</span><span class="mg">47.6%</span></div>
+        <div class="row opt"><span class="pn"><span class="sub">└ 잔망루피볼</span></span><span>29,900</span><span class="nv">26,910</span><span class="fc">28,405</span><span class="fe low">24,219</span><span class="mg">36.5%</span></div>
+        <div class="row main"><span class="pn"><b>릴렉스틱 오리지널</b><span class="chip super">슈퍼적립</span></span><span>43,900</span><span class="nv">39,510</span><span class="fc">41,705</span><span class="fe low">35,559</span><span class="mg">48.2%</span></div>
+        <div class="row opt"><span class="pn"><span class="sub">└ 숏</span></span><span>33,900</span><span class="nv">30,510</span><span class="fc">32,205</span><span class="fe low">27,459</span><span class="mg">41.0%</span></div>
+        <div class="row opt"><span class="pn"><span class="sub">└ 롱</span></span><span>54,900</span><span class="nv">49,900</span><span class="fc">52,155</span><span class="fe low">44,910</span><span class="mg">52.4%</span></div>
+        <div class="row main"><span class="pn"><b>릴렉스틱 오리지널+볼</b><span class="chip super">슈퍼적립</span> <span class="chip gray">+포인트링</span></span><span>67,900</span><span class="nv">62,900</span><span class="fc">64,505</span><span class="fe low">56,610</span><span class="mg">43.4%</span></div>
+        <div class="row opt"><span class="pn"><span class="sub">└ 숏+볼</span><span class="chip gray">+포인트링</span></span><span>57,900</span><span class="nv">52,900</span><span class="fc">55,005</span><span class="fe low">47,610</span><span class="mg">39.6%</span></div>
+        <div class="row opt"><span class="pn"><span class="sub">└ 롱+볼</span><span class="chip gray">+포인트링</span></span><span>77,900</span><span class="nv">72,900</span><span class="fc">74,005</span><span class="fe low">65,610</span><span class="mg">46.3%</span></div>
+        <div class="row main"><span class="pn"><b>바리바디 릴렉스틱 + 마사지볼 홀리데이 에디션</b> <span class="chip blue">12/18(금) 하루</span></span><span>69,900</span><span class="nv">64,900</span><span class="fc">66,405</span><span class="fe na">—</span><span class="mg">64.8%</span></div>
     </div>
     <div class="pblock">
       <div class="ph"><h3>소중한 사람을 위한 선물</h3><span class="chip gray">9만원↑</span></div>
-      <div class="row hd"><span class="pn">제품</span><span>할인가</span><span class="nv">네이버 쿠폰가</span><span class="fc">5% 쿠폰가</span><span>마진율</span></div>
-        <div class="row main"><span class="pn"><b>마사지 3종세트 그린</b> <span class="chip gray">+포인트링</span></span><span>95,900</span><span class="nv">90,900</span><span class="fc">91,105</span><span class="mg">61.7%</span></div>
-        <div class="row opt"><span class="pn"><span class="sub">└ 핑크</span><span class="chip gray">+포인트링</span></span><span>95,900</span><span class="nv">90,900</span><span class="fc">91,105</span><span class="mg">62.8%</span></div>
-        <div class="row main"><span class="pn"><b>슬림벨트 v3 암밴드 세트</b></span><span>106,900</span><span class="nv">99,417</span><span class="fc">101,555</span><span class="mg">33.5%</span></div>
+      <div class="row hd"><span class="pn">제품</span><span>할인가</span><span class="nv">네이버 쿠폰가</span><span class="fc">5% 쿠폰가</span><span class="fe">적립 후 체감가</span><span>마진율</span></div>
+        <div class="row main"><span class="pn"><b>마사지 3종세트 그린</b> <span class="chip gray">+포인트링</span></span><span>95,900</span><span class="nv">90,900</span><span class="fc">91,105</span><span class="fe na">—</span><span class="mg">61.7%</span></div>
+        <div class="row opt"><span class="pn"><span class="sub">└ 핑크</span><span class="chip gray">+포인트링</span></span><span>95,900</span><span class="nv">90,900</span><span class="fc">91,105</span><span class="fe na">—</span><span class="mg">62.8%</span></div>
+        <div class="row main"><span class="pn"><b>슬림벨트 v3 암밴드 세트</b><span class="chip super">슈퍼적립</span></span><span>106,900</span><span class="nv">99,417</span><span class="fc">101,555</span><span class="fe low">89,475</span><span class="mg">33.5%</span></div>
     </div>
 
     <div class="basis">
       <div><b>표기</b><span>굵은 글씨는 네이버 제안서에 낸 상품 페이지 대표 가격, └ 는 같은 페이지 옵션이다. 빨간 숫자는 공구가보다 낮은 가격이다.</span></div>
-      <div><b>공구가</b><span>5% 쿠폰가와 네이버 쿠폰가 모두 공구가 이상이어야 한다. 오리지널 · 잔망루피 39,000 · 숏 29,000 · 롱 49,000 · 릴렉스틱볼 25,900 · 올인원 29,900 · 오리지널+볼 61,900 · 슬림벨트 99,000원 · 3종세트는 공구 판매 없음.</span></div>
+      <div><b>공구가</b><span>5% 쿠폰가와 네이버 쿠폰가 모두 공구가 이상이어야 한다. 오리지널 · 잔망루피 39,000 · 숏 29,000 · 롱 49,000 · 릴렉스틱볼 · 잔망루피볼 25,900 · 볼 1+1 49,900 · 올인원 29,900 · 올인원 1+1 57,900 · 오리지널+볼 · 잔망루피 세트 61,900 · 숏+볼 51,900 · 롱+볼 71,900 · 슬림벨트 99,000원 · 3종세트는 공구 판매 없음 (자사몰 민쓰마켓 공구 페이지 기준).</span></div>
       <div><b>네이버 쿠폰가</b><span>네이버가 비용을 내는 선착순 쿠폰 중 할인이 가장 큰 것 기준. 10%(1만원↑ · 최대 5천원) · 7%(10만원↑ · 최대 2만원) · 5%(30만원↑ · 최대 7만원), 매일 00 · 10 · 18시 발급.</span></div>
-      <div><b>마진율</b><span>5% 쿠폰가 기준. 결제수수료 3.63% + 판매연동수수료(오리지널 · 잔망루피 · 오리지널+볼 · 슬림벨트 20%, 릴렉스틱볼 15%, 그 밖 2%) · 원가 · 배송비 2,361원 · 포인트링 1,605원 반영.</span></div>
+      <div><b>슈퍼적립</b><span>릴렉스틱(잔망루피 포함) · 릴렉스틱볼 · 릴렉스틱+볼 세트 · 슬림벨트 · 올인원마사지기에 적용 예정. 고객은 결제 금액의 최대 10%를 적립받는다. 적립 후 체감가 = 할인이 가장 큰 쿠폰가 × 0.9 (최대 적립 기준). 빨간 체감가는 공구가보다 낮다.</span></div>
+      <div><b>마진율</b><span>5% 쿠폰가 기준. 결제수수료 3.63% + 판매연동수수료(슈퍼적립 상품 20%, 릴렉스틱볼 15%, 그 밖 2% · 올인원 슈퍼적립 수수료는 20%로 가정) · 원가 · 배송비 2,361원 · 포인트링 1,605원 반영.</span></div>
       <div><b>홀리데이 에디션</b><span>크림베이지 한정 컬러 세트, 새 상품 페이지로 12/18(금) 하루만 판매 · 12/21(월) 출고.</span></div>
     </div>
   </div>
